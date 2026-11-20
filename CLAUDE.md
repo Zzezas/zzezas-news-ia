@@ -1,0 +1,21 @@
+# CLAUDE.md
+
+## Sobre o projeto
+
+**zzezas-news-ia** é uma implementação do **TabNews** seguindo o **curso.dev**, porém desta vez construída com o auxílio de agentes de IA.
+
+## Stack
+
+- Next.js (App Router)
+- React
+- TypeScript
+
+## Comandos
+
+- `npm run dev`: servidor de desenvolvimento
+- `npm run build`: build de produção
+- `npm run start`: roda o build de produção
+
+## Convenções
+
+- Idioma do projeto, commits e conteúdo: português do Brasil.
