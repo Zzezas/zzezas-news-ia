@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Mamãe",
+  title: "Zesas News — Em construção",
 };
 
 export default function RootLayout({
