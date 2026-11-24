@@ -15,6 +15,7 @@
 - `npm run dev`: servidor de desenvolvimento
 - `npm run build`: build de produção
 - `npm run start`: roda o build de produção
+- `npm run lint`: roda o ESLint
 
 ## Convenções
 
