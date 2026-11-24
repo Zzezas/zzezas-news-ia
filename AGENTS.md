@@ -16,6 +16,8 @@
 - `npm run build`: build de produção
 - `npm run start`: roda o build de produção
 - `npm run lint`: roda o ESLint
+- `npm run format`: formata os arquivos com o Prettier
+- `npm run format:check`: verifica a formatação sem alterar arquivos
 
 ## Convenções
 
