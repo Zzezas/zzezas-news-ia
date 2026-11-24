@@ -8,7 +8,7 @@
 
 - Next.js (App Router)
 - React
-- TypeScript
+- JavaScript
 
 ## Comandos
 

@@ -6,7 +6,7 @@ export const revalidate = 60;
 
 const TABNEWS_URL = "https://www.tabnews.com.br";
 
-async function buscarTotalDeConteudos(): Promise<number | null> {
+async function buscarTotalDeConteudos() {
   try {
     const resposta = await fetch(
       `${TABNEWS_URL}/api/v1/contents?per_page=1&strategy=new`,
@@ -34,7 +34,7 @@ export default async function Home() {
       <p className="frase">
         Estamos neste exato momento reconstruindo TabNews, um lugar na internet
         para quem trabalha com tecnologia e precisa consumir conteúdos com valor
-        concreto, agora chamado por mim Zesas News.
+        concreto, agora chamado por mim zZezas News.
       </p>
       <p className="total">
         {total !== null ? (
