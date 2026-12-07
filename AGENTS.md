@@ -18,6 +18,8 @@
 - `npm run lint`: roda o ESLint
 - `npm run format`: formata os arquivos com o Prettier
 - `npm run format:check`: verifica a formatação sem alterar arquivos
+- `npm test`: faz o build de produção, sobe o servidor, roda os testes com o Vitest e desliga o servidor ao final
+- `npm run test:watch`: roda o Vitest em modo watch, sem refazer o build (exige um `npm run build` antes)
 
 ## Convenções
 
