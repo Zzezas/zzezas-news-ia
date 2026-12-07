@@ -1,4 +1,3 @@
-import { notFound } from "next/navigation";
 import Confete from "./components/Confete";
 
 // ISR: a página é servida estática e regenerada em segundo plano a cada 60s,
@@ -26,9 +25,6 @@ async function buscarTotalDeConteudos() {
 }
 
 export default async function Home() {
-  // QUEBRADO DE PROPÓSITO: valida que o CI detecta a home fora do ar.
-  notFound();
-
   const total = await buscarTotalDeConteudos();
 
   return (
