@@ -18,9 +18,16 @@
 - `npm run lint`: roda o ESLint
 - `npm run format`: formata os arquivos com o Prettier
 - `npm run format:check`: verifica a formatação sem alterar arquivos
-- `npm test`: faz o build de produção, sobe o servidor, roda os testes com o Vitest e desliga o servidor ao final
+- `npm run services:up`: sobe o Postgres local no Docker (credenciais em `.env.development`)
+- `npm run services:stop`: para o container do Postgres
+- `npm run services:down`: remove o container do Postgres
+- `npm test`: sobe o Postgres, faz o build de produção, sobe o servidor, roda os testes com o Vitest e desliga o servidor ao final
 - `npm run test:watch`: roda o Vitest em modo watch, sem refazer o build (exige um `npm run build` antes)
 
 ## Convenções
 
 - Idioma do projeto, commits e conteúdo: português do Brasil.
+
+## Testes
+
+- Toda rota precisa de um teste E2E em `tests/`. O teste faz requisições HTTP ao servidor de verdade (`next start`), que por sua vez acessa o banco de dados de verdade. Nada de mocks do servidor ou do banco.
