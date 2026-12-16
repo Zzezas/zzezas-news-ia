@@ -19,9 +19,3 @@ describe("GET /api/v1/status", () => {
     expect(database.opened_connections).toBe(1);
   });
 });
-
-describe("Teste sem expect (quebra proposital)", () => {
-  test("não verifica nada", async () => {
-    await fetch(`${URL_BASE}/api/v1/status`);
-  });
-});
