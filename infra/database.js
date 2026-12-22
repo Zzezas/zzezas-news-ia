@@ -1,6 +1,13 @@
 import { Client } from "pg";
 
 function configuracao() {
+  // Bancos hospedados (ex.: Neon) entregam uma URL única, que tem prioridade
+  // sobre as credenciais separadas. O SSL fica ligado por padrão, validando o
+  // certificado; um `sslmode` presente na URL prevalece sobre ele.
+  if (process.env.DATABASE_URL) {
+    return { connectionString: process.env.DATABASE_URL, ssl: true };
+  }
+
   return {
     host: process.env.POSTGRES_HOST,
     port: Number(process.env.POSTGRES_PORT),
