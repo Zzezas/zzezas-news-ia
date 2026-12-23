@@ -31,3 +31,11 @@
 ## Testes
 
 - Toda rota precisa de um teste E2E em `tests/`. O teste faz requisições HTTP ao servidor de verdade (`next start`), que por sua vez acessa o banco de dados de verdade. Nada de mocks do servidor ou do banco.
+
+## Fluxo de trabalho (GitHub Flow)
+
+- Nunca faça commit direto na `main`. Toda mudança entra por uma branch própria e um pull request.
+- Antes de criar a branch, atualize a `main`: `git switch main && git pull --ff-only`. Crie a nova branch sempre a partir dela.
+- Nomeie a branch como `tipo/descricao-curta` (ex.: `feat/status-banco`, `ci/workflow-linting`).
+- Só faça o merge do PR com o CI passando.
+- Depois do merge, volte para a `main`, atualize-a e apague a branch local e a remota.
